@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --no-turbopack --yes)",
+      "Read(//c/Users/hamki/OneDrive/Desktop/**)",
+      "Bash(npx create-next-app@latest ouwan --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --no-turbopack --yes)",
+      "Bash(Move-Item 'C:\\\\Users\\\\hamki\\\\OneDrive\\\\Desktop\\\\ouwan\\\\*' 'C:\\\\Users\\\\hamki\\\\OneDrive\\\\Desktop\\\\오운완\" -Force *)",
+      "Bash(Move-Item 'C:\\\\Users\\\\hamki\\\\OneDrive\\\\Desktop\\\\ouwan\\\\.gitignore' 'C:\\\\Users\\\\hamki\\\\OneDrive\\\\Desktop\\\\오운완\" -Force *)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\hamki\\\\OneDrive\\\\Desktop\\\\ouwan\" -Recurse -Force)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --yes)",
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add button card avatar badge separator skeleton input textarea)",
+      "Bash(npm run *)",
+      "Bash(curl *)",
+      "Bash(node -e ' *)",
+      "Bash(npx playwright *)",
+      "PowerShell(taskkill *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(xargs grep -l \"proxy\\\\|middleware\")",
+      "PowerShell(Get-Process *)"
+    ]
+  }
+}
